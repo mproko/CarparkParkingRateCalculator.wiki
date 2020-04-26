@@ -2,13 +2,12 @@ CarparkParkingRateCalculator
 
 CarparkParkingRateCalculator Demonstration Code
 
-Setup as ASP.NET Core Web API function: // GET: calc/EntryDateTime, ExitDateTime
+Setup as ASP.NET Core Web API function.
+// GET: calc/EntryDateTime, ExitDateTime
 
-    CarparkParkingRateCalculator Class is the core object which uses the rest of the objects for the calcualtion.
-
-    CarparkParkingRateCalculator.getParkingRate is the main method which calculate the Parking Rate based on provided EntryDate and ExitDate values.
-
-    Result Parking Rate is returned as CalculatedRate Object.
+* CarparkParkingRateCalculator Class is the core object which uses the rest of the objects for the calcualtion.
+* CarparkParkingRateCalculator.getParkingRate is the main method which calculate the Parking Rate based on provided EntryDate and ExitDate values.
+* Result Parking Rate is returned as CalculatedRate Object.
 
     Each Individual CarPark Rate is defined as Individual Rate Class and they all implement the IParkingRate Interface. These are the Classes: RateEarlyBird, RateNightRate, RateWeekendRate and RateStandard.
 
