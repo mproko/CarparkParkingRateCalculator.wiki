@@ -16,5 +16,5 @@ Setup as ASP.NET Core Web API function.
 * For demostration, comments are only included RateEarlyBird and CarparkParkingRateCalculator Classes.
 * CarparkParkingRateCalculatorTestProject Project for Unit Testing in only created for the RateEarlyBird and CarparkParkingRateCalculator Classes too, and it covers only subset of the tests.
 
-
+![]( CarparkParkingRateCalculator/CarparkParkingRateCalculatorUML.jpeg )
 
